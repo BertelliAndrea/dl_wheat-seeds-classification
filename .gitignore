@@ -1,0 +1,13 @@
+#Default ignore
+# Byte-compiled / optimized / DLL files
+__pycache__/
+
+# Venv
+venv/
+env/
+
+#vscode
+.vscode/
+
+# Pipfile.lock
+Pipfile.lock
